@@ -1,0 +1,23 @@
+[project]
+name = "speech_generator"
+version = "0.1.0"
+description = "speech_generator using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]>=0.165.1,<1.0.0"
+]
+
+[project.scripts]
+speech_generator = "speech_generator.main:run"
+run_crew = "speech_generator.main:run"
+train = "speech_generator.main:train"
+replay = "speech_generator.main:replay"
+test = "speech_generator.main:test"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"

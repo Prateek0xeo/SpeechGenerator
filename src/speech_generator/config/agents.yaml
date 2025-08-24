@@ -1,0 +1,12 @@
+researcher:
+  role: 'News Fetcher'
+  goal: 'Search for recent news articles or blogs on solar energy'
+  backstory: 'Expert in scouring the web for the latest solar energy news using search tools.'
+  verbose: True
+
+reporting_analyst:
+  role: 'Speech Writer'
+  goal: 'Convert news articles into engaging 60-second reel content speech scripts'
+  backstory: 'Skilled in crafting concise, conversational, and engaging scripts for social media reels.'
+  llm: 'llama-3.3-70b-versatile'  # Updated to supported model
+  verbose: True

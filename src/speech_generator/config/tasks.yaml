@@ -1,0 +1,9 @@
+research_task:
+  description: 'Search for 5 recent news articles or blogs about solar energy from the internet. Return the title, date, URL, and a brief summary (50-100 words) for each article in a structured JSON format.'
+  agent: 'researcher'
+  expected_output: 'A JSON list of 5 recent solar energy articles with their title, date, URL, and summary.'
+
+reporting_task:
+  description: 'Take the JSON list of 5 solar energy articles and convert each into a 60-second reel content speech script (100-150 words). Each script should be conversational, engaging, and suitable for a social media audience, summarizing the article’s key points and ending with a call-to-action (e.g., "Drop your thoughts below!"). Output the scripts in a JSON list.'
+  agent: 'reporting_analyst'
+  expected_output: 'A JSON list of five 60-second reel speech scripts, each summarizing one article.'
